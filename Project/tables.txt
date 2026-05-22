@@ -1,0 +1,51 @@
+Global:
+    bool b1
+    bool b2
+    string bfunc(bool, string)
+    int f(int)
+    float fx
+    int ix
+    A oba
+    B obb
+    string s
+
+A:
+    int constructor()
+    int g(int)
+    int x
+    int y
+
+constructor:
+
+g:
+    int z
+
+f:
+    int b
+    bool flag
+    int x
+    int z
+
+B:
+    int b
+    int bb
+    int constructor()
+    int f(int)
+    int g(int)
+
+constructor:
+
+g:
+    A a
+    int x
+    int z
+
+f:
+    int z
+
+bfunc:
+    bool b
+    string s
+
+main:
+

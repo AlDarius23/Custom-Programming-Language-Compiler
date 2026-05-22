@@ -1,0 +1,97 @@
+class A {
+    int x;
+    int y;
+    
+    // A()
+    int constructor() {
+        
+        // self.x
+        x = 19;
+        y = 90;
+    }
+
+    int g(int z) {
+        return z + 100;
+    }
+}
+
+int f(int z) {
+    int x; int b;
+    x = 5; b = 10;
+    bool flag;
+
+    if(flag == true) {
+        return x + b;
+    }
+    return z * 10;
+}
+
+class B {
+    int b;
+    int bb;
+
+    int constructor() {
+        b = 5;
+        bb = 10;
+    }
+
+    int g(int z) {
+        A a; int x;
+        a.constructor();
+        x = 100;
+        return x + a.x + z;
+    }
+
+    int f(int z) {
+        return 200 * z;
+    }
+}
+
+string bfunc(bool b, string s) {
+    if( b == true ) {
+       return s;
+    }
+    else {
+        return "bau";
+    }
+}
+
+float fx;
+string s;
+int ix;
+bool b1;
+bool b2;
+B obb; A oba;
+main {
+    fx = 65.0;
+    fx = fx + 10.0 * fx - 65.0;
+    print(fx);
+
+    s = "test";
+    print(s);
+    s = "otherstr";
+    print(s);
+
+    oba.constructor();
+    obb.constructor();
+    ix = 10;
+    ix = ix + (ix + f(ix*4))*2 + oba.x * oba.y + oba.g(10) + obb.b * obb.bb;
+    print(ix);
+
+    oba.x = f(1000);
+    oba.y = f(100);
+    b2 = true;
+    b1 = b2 || b2 == false;
+    print(bfunc(b1, "s"));
+
+    print(f(ix) + 5 > 5 + obb.b);
+    print(ix+5 > ix+6);
+    print(b1 == false);
+    print(oba.x == oba.y);
+
+    print(ix+5 > ix+6 || (b1 == false && f(ix) + 5 > 5 + obb.b) || oba.x == oba.y);
+
+    if(ix+2 > ix + 5 && ix + 3 > f(45*3) - 10) {
+        ix = 100;
+    }
+}

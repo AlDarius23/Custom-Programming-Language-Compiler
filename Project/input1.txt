@@ -1,0 +1,101 @@
+class A {
+    int x;
+    int y;
+    float z;
+
+    int constructor() {
+        x = 19;
+        y = 90;
+    }
+
+    int g(int z) {
+        return z * 100;
+    }
+
+    float fl(int x) {
+        if(x == 20) {
+            return 10.0;
+        }
+        return 20.0;
+    }
+}
+
+int f(int z, float x, bool b) {
+    if (b == true && x > 1.0){
+        return z * 10;
+    } 
+    return z;
+}
+
+class B {
+    int b;
+    int bb;
+
+    int constructor() {
+        b = 5;
+        bb = 10; 
+    }
+
+    int g(int z) {
+        return z + b;
+    }
+
+    int f(int z) {
+        int var;
+        if(z > 4) {
+            
+            var = 0;
+            return var+5;
+        }
+        return b + bb * z;
+    }
+}
+
+string bfunc(bool b, string s) {
+    if( b == true ) {
+       return s; 
+    }
+    else {
+        return "bau";
+    }
+}
+
+float fx;
+int x;
+int z;
+string s;
+int ix;
+int ix;
+bool b1;
+bool b2;
+B obb; 
+A oba; 
+
+main {       
+    zzz = 10;
+
+    fx = 65.0;
+    ix = 10;
+    print(fx - 65.0 + f(10, 10.0, true));
+    fx = fx * 10 + f(10, 10.0, true) + ix; 
+    s = "test";
+    b1 = true;
+    b2 = b1;
+    print(s + b1);
+    b1 = b1 + b2;
+    fx = b1 || b2;
+    
+    oba.constructor();
+    obb.constructor();
+    
+    oba.x = oba.b + bfunc(b1, s);
+    oba.x = obb.b + fx;
+
+    print(f(ix, fx, fx));
+    print(f(ix, fx, true, true));
+
+    oba.f(ix);
+    oba.g(fx);
+    oba.zzz = 100;
+    oba.x = oba.x + oba.fl(ix);
+}
